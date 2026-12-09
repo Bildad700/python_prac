@@ -22,3 +22,14 @@ for line in content:
         log_counts["ERROR"]+= 1
 print("Log Summary", log_counts)
 
+
+errors = []
+for line in content:
+    if "ERROR" in line:
+        errors.append(line)
+
+print("ERROR REPORT")
+print("-" * 32)
+
+for error in errors:
+    print(error.strip())
